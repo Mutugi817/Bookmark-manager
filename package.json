@@ -1,0 +1,29 @@
+{
+  "name": "bookmark-manager",
+  "version": "1.0.0",
+  "description": "bookmark manager application api",
+  "keywords": [
+    "bookmark",
+    "manager"
+  ],
+  "homepage": "https://github.com/Mutugi817/Bookmark-manager#readme",
+  "bugs": {
+    "url": "https://github.com/Mutugi817/Bookmark-manager/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mutugi817/Bookmark-manager.git"
+  },
+  "license": "MIT",
+  "author": "Brian Mutugi",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.6"
+  }
+}

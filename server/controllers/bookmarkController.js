@@ -1,0 +1,1 @@
+import bookmarkModel from "../models/Bookmark.js";
